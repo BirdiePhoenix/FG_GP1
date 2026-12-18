@@ -1,0 +1,9 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:VisualElement name="onboardingUI" style="flex-grow: 1; position: relative; background-color: rgb(106, 60, 33);">
+        <ui:Image source="project://database/Assets/Sprites/UI/1000029585%20(2).png?fileID=-3712697046929249933&amp;guid=659cf0dd894a7614289491a43522524c&amp;type=3#1000029585 (2)_0" style="position: absolute; bottom: 0;"/>
+        <ui:Image source="project://database/Assets/Sprites/UI/1000029624.png?fileID=-894032957689754272&amp;guid=29cc73bc9ffb45640b43c2d00a301a8f&amp;type=3#1000029624_0" style="position: absolute; bottom: auto; right: 0;"/>
+        <ui:Image source="project://database/Assets/Sprites/UI/1000029785.png?fileID=-6422395073671407255&amp;guid=910d93d08a2f47245af0b982864c3281&amp;type=3#1000029785_0" style="position: absolute; bottom: auto; top: 0;"/>
+        <ui:Image source="project://database/Assets/Sprites/UI/1000029786.png?fileID=-4334224620484737255&amp;guid=f8ea576fecbdd5b4babf9c206b19012b&amp;type=3#1000029786_0" style="position: absolute; bottom: 0;"/>
+        <ui:Image source="project://database/Assets/Sprites/UI/1000029864.png?fileID=8616423647112329483&amp;guid=559736fc1e065e74dbacd3ae5d54cb98&amp;type=3#1000029864_0"/>
+    </ui:VisualElement>
+</ui:UXML>

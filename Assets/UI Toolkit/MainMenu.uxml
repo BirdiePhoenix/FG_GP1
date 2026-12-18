@@ -1,0 +1,31 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/USSClasses/menuButtons.uss?fileID=7433441132597879392&amp;guid=08679f12cfd90d5469f28284e8488d37&amp;type=3#menuButtons"/>
+    <ui:VisualElement name="mainMenuScreen" style="flex-grow: 1; background-color: rgb(137, 85, 49); display: flex;">
+        <ui:Image source="project://database/Assets/Sprites/UI/1000029743.png?fileID=2574571145413217804&amp;guid=9b92c36dece78c64992a7039362af969&amp;type=3#1000029743_0" tint-color="rgba(125, 65, 16, 0.51)" style="position: absolute;"/>
+        <ui:Image source="project://database/Assets/Sprites/UI/1000029585%20(2).png?fileID=-3712697046929249933&amp;guid=659cf0dd894a7614289491a43522524c&amp;type=3#1000029585 (2)_0" style="bottom: 0; position: absolute;"/>
+        <ui:Image source="project://database/Assets/Sprites/UI/1000029785.png?fileID=-6422395073671407255&amp;guid=910d93d08a2f47245af0b982864c3281&amp;type=3#1000029785_0" name="screenborderTop" style="position: absolute;"/>
+        <ui:Image source="project://database/Assets/Sprites/UI/1000029624.png?fileID=-894032957689754272&amp;guid=29cc73bc9ffb45640b43c2d00a301a8f&amp;type=3#1000029624_0" style="position: absolute; right: 0;"/>
+        <ui:Image source="project://database/Assets/Sprites/UI/1000029786.png?fileID=-4334224620484737255&amp;guid=f8ea576fecbdd5b4babf9c206b19012b&amp;type=3#1000029786_0" style="position: absolute;"/>
+        <ui:Image source="project://database/Assets/Sprites/UI/1000029817.png?fileID=-4755681769977136782&amp;guid=34fb325733b396b49aea8f58711ada82&amp;type=3#1000029817_0" style="position: absolute; bottom: 0; align-self: center; padding-left: 85px;"/>
+        <ui:Label text="Glimmer Dream" name="mainMenuText" style="-unity-text-align: upper-center; -unity-font-style: normal; font-size: 120px; color: rgb(255, 255, 255); margin-top: 109px; -unity-font-definition: url(&quot;project://database/Assets/Fonts/cCaves.ttf?fileID=12800000&amp;guid=8adc2c451996f9f45af86d978b4f3eb7&amp;type=3#cCaves&quot;); text-shadow: 25px 25px 0 rgb(0, 0, 0);"/>
+        <ui:VisualElement name="buttonSection" style="flex-grow: 1; margin-top: 193px; margin-bottom: 147px; margin-left: 82px; display: flex;">
+            <ui:Button text="Start Game" name="startButton" class="Button"/>
+            <ui:Button text="Settings" name="startButton" class="Button"/>
+            <ui:Button text="Exit" name="exitButton" class="Button"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+    <ui:VisualElement name="settingsScreen" style="flex-grow: 1; background-color: rgb(137, 85, 49); display: none;">
+        <ui:Image source="project://database/Assets/Sprites/UI/1000029864.png?fileID=8616423647112329483&amp;guid=559736fc1e065e74dbacd3ae5d54cb98&amp;type=3#1000029864_0" tint-color="rgba(125, 65, 16, 0.51)" style="position: absolute;"/>
+        <ui:Image source="project://database/Assets/Sprites/UI/1000029585%20(2).png?fileID=-3712697046929249933&amp;guid=659cf0dd894a7614289491a43522524c&amp;type=3#1000029585 (2)_0" style="bottom: 0; position: absolute;"/>
+        <ui:Image source="project://database/Assets/Sprites/UI/1000029785.png?fileID=-6422395073671407255&amp;guid=910d93d08a2f47245af0b982864c3281&amp;type=3#1000029785_0" name="screenborderTop" style="position: absolute;"/>
+        <ui:Image source="project://database/Assets/Sprites/UI/1000029624.png?fileID=-894032957689754272&amp;guid=29cc73bc9ffb45640b43c2d00a301a8f&amp;type=3#1000029624_0" style="position: absolute; right: 0;"/>
+        <ui:Image source="project://database/Assets/Sprites/UI/1000029786.png?fileID=-4334224620484737255&amp;guid=f8ea576fecbdd5b4babf9c206b19012b&amp;type=3#1000029786_0" style="position: absolute;"/>
+        <ui:Label text="Settings" name="mainMenuText" style="-unity-text-align: upper-center; -unity-font-style: normal; font-size: 120px; color: rgb(255, 255, 255); margin-top: 109px; -unity-font-definition: url(&quot;project://database/Assets/Fonts/cCaves.ttf?fileID=12800000&amp;guid=8adc2c451996f9f45af86d978b4f3eb7&amp;type=3#cCaves&quot;); text-shadow: 25px 25px 0 rgb(0, 0, 0);"/>
+        <ui:VisualElement name="buttonSection" style="flex-grow: 1; margin-top: 235px; margin-bottom: 147px; margin-left: 82px; display: flex; position: absolute; bottom: auto; align-self: center;">
+            <ui:Button text="Main Menu" name="Return" class="Button" style="align-self: flex-start; position: absolute; height: 140px; width: 348px; left: -451px; top: -164px; padding-left: 5px;"/>
+            <ui:Slider label="Volume" value="42" high-value="100" class="Slider SettingsButton slider"/>
+            <ui:Slider label="Music" value="42" high-value="100" class="SettingsButton slider"/>
+            <ui:Slider label="SFX" value="42" high-value="100" class="SettingsButton slider"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

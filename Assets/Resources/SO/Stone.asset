@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0ab9dfb6cd4725418ed19c9cc728f37, type: 3}
+  m_Name: Stone
+  m_EditorClassIdentifier: Assembly-CSharp::DestructbleSO
+  health: 3
+  amountOfHits: 0
+  sprites:
+  - {fileID: 21300000, guid: 852d2082a14d3174abb414caed844d3e, type: 3}
+  - {fileID: 21300000, guid: 6376f46bd47b803488d61841673bb2fa, type: 3}
+  - {fileID: 21300000, guid: 9ffaa94b2a0a43646bb9798666ed7ec1, type: 3}

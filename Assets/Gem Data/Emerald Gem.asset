@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6412c1c09d1cb2d4089f7ca8665fd948, type: 3}
+  m_Name: Emerald Gem
+  m_EditorClassIdentifier: Assembly-CSharp::GemData
+  _gemValue: 400
+  _gemName: 
+  _spriteImage: {fileID: 4063884222152227866, guid: 8b58c61addb70c1499ae5c63ba047df4, type: 3}
+  _audioClip: {fileID: 0}
