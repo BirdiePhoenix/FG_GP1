@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 5069640758419285138}
   - component: {fileID: 820003063861823961}
   - component: {fileID: 4154418978311949662}
-  - component: {fileID: 4675619877284837139}
+  - component: {fileID: 7840449205822479047}
   - component: {fileID: 4101913765199938451}
   m_Layer: 0
   m_Name: GaryDeposit 1
@@ -116,8 +116,11 @@ MonoBehaviour:
   multiplierIncrease: 0.1
   maxMultiplier: 2
   timeBetweenLoops: 0.2
+  currentInventory: []
+  notDepositSprite: {fileID: 0}
+  depositSprite: {fileID: 0}
   _textUI: {fileID: 0}
---- !u!114 &4675619877284837139
+--- !u!114 &7840449205822479047
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -126,11 +129,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 5617328271109335493}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2da6bdd890b5f9e4c82d7c975fe5a440, type: 3}
+  m_Script: {fileID: 11500000, guid: a3613045b93c02640a511b6ee0bf4417, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DepositVisible
   hideVFX: {fileID: 0}
-  destroyTimeCheckpoint: 0
+  destroyTimeCheckpoint: 30
   soundManager: {fileID: 0}
 --- !u!58 &4101913765199938451
 CircleCollider2D:
