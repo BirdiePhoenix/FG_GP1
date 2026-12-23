@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 264545157300022855}
   - component: {fileID: 7624082877114424360}
   - component: {fileID: 5885913689099248628}
+  - component: {fileID: -5947970865257416366}
   - component: {fileID: -1516165768679256010}
   - component: {fileID: 2449953603641792921}
   m_Layer: 3
@@ -128,12 +129,26 @@ MonoBehaviour:
   - {fileID: -3720754190248170358, guid: eea45a55c81778948afde9afb365188e, type: 3}
   - {fileID: -3847181040148323202, guid: a189bdc6a30af43439c7f5d74cb2c867, type: 3}
   - {fileID: -4911047390006013998, guid: 4f1eb5902e8a6a846aadcf74db392916, type: 3}
-  dirtChance: 5
-  rockChance: 8
-  obsidianChance: 11
   health: 2
-  _crystalDropType: 0
+  crystalDropType: 0
   breakPrefab: {fileID: 8166428677156080154, guid: 41aef3ed678d79c44a9c301ea01f7f2f, type: 3}
+--- !u!114 &-5947970865257416366
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4529800938929207157}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34729dad4882a0a458fd55ae1a1be96b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpawnData
+  dirtBlockChance: 5
+  rockBlockChance: 3
+  obsidianBlockChance: 2
+  goldCrystalChance: 6
+  rainbowCrystalChance: 4
 --- !u!114 &-1516165768679256010
 MonoBehaviour:
   m_ObjectHideFlags: 0

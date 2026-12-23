@@ -39,26 +39,24 @@ public class Diggable : MonoBehaviour
     private int crystalAmount = 0;
 
     public float Health { get => health; set => health = value; }
-    public CrystalDropType _crystalDropType;
+    public CrystalDropType crystalDropType;
 
     [Header("FromBlockSelector")]
     private int spriteLevel = 0;
     private Sprite[] sprites;
     private BlockType blockType;
+    private SpawnData spawnData;
     
     //Test
     SpriteRenderer spriteRenderer;
     float maxHealth;
     Color startColor;
-    public void ChangeCrystalType(CrystalDropType type)
-    {
-        _crystalDropType = type;
-        SelectCrystalBlock();
-    }
+    
     private void Start()
     {
         maxHealth = health;
         spriteRenderer = GetComponent<SpriteRenderer>();
+        spawnData = GetComponent<SpawnData>();
         //startColor = sr.color;
         GenerateBlockTypes();
     }
@@ -80,7 +78,7 @@ public class Diggable : MonoBehaviour
 
         if (health <= 1)
         {
-            SpawnCrystal(_crystalDropType);
+            SpawnCrystal(crystalDropType);
         }
         
         if (health <= 0)
@@ -135,7 +133,7 @@ public class Diggable : MonoBehaviour
 
     public void GenerateBlockTypes()
     {
-        if (_crystalDropType == CrystalDropType.NONE)
+        if (crystalDropType == CrystalDropType.NONE)
         {
             SelectBlock();
         }
@@ -147,16 +145,17 @@ public class Diggable : MonoBehaviour
     
     private void SelectBlock()
     {
-        int randomNum = Random.Range(0,11);
-        if (randomNum < SpawnData.Instance.DirtBlockChance)
+        int randomNum = Random.Range(1,10);
+        if (randomNum < spawnData.DirtBlockChance && spawnData.DirtBlockChance >= 1)
         {
             blockType = BlockType.DIRT;
         }
-        else if (randomNum < SpawnData.Instance.RockBlockChance)
+        else if (randomNum < (spawnData.DirtBlockChance + spawnData.RockBlockChance)
+                 && spawnData.RockBlockChance >= 1)
         {
             blockType = BlockType.STONE;
         }
-        else if(randomNum <= 11)
+        else if(randomNum <= 10)
         {
             blockType = BlockType.OBSIDIAN;
         }
@@ -189,31 +188,54 @@ public class Diggable : MonoBehaviour
 
     public void SelectCrystalBlock()
     {
+        int randomNum = Random.Range(1,10);
 
-        if (_crystalDropType == CrystalDropType.SMALL)
+        if (randomNum < spawnData.GoldCrystalChance && spawnData.GoldCrystalChance >= 1)
         {
+            crystalDropType = CrystalDropType.SMALL;
             blockType = BlockType.GOLDCRYSTAL;
         }
-        else if (_crystalDropType == CrystalDropType.BIG)
+        else if(spawnData.RainbowCrystalChance >= 1)
         {
+            crystalDropType = CrystalDropType.BIG;
             blockType = BlockType.RAINBOWCRYSTAL;
+        }
+        else if(randomNum < 1)
+        {
+            crystalDropType = CrystalDropType.NONE;
         }
         else
         {
             throw new InvalidOperationException("Out of range!");
         }
+        
 
-        switch (blockType) 
+        // if (_crystalDropType == CrystalDropType.SMALL)
+        // {
+        //     blockType = BlockType.GOLDCRYSTAL;
+        // }
+        // else if (_crystalDropType == CrystalDropType.BIG)
+        // {
+        //     blockType = BlockType.RAINBOWCRYSTAL;
+        // }
+        // else
+        // {
+        //     throw new InvalidOperationException("Out of range!");
+        // }
+
+        switch (crystalDropType) 
         {
-            case BlockType.GOLDCRYSTAL:
+            case CrystalDropType.SMALL:
                 sprites = goldSprites;
                 spriteRenderer.sprite = sprites[spriteLevel];
                 Health = 2;
                 break;
-            case BlockType.RAINBOWCRYSTAL:
+            case CrystalDropType.BIG:
                 sprites = rainbowSprites;
                 spriteRenderer.sprite = sprites[spriteLevel];
                 Health = 5;
+                break;
+            case CrystalDropType.NONE:
                 break;
             default:
                 throw new InvalidOperationException("Not a valid Block Type!");

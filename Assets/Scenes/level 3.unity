@@ -28499,6 +28499,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -30293,6 +30301,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -35441,6 +35457,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -38776,6 +38800,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -41832,6 +41864,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -42378,6 +42418,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -44803,10 +44851,10 @@ PrefabInstance:
     - target: {fileID: 1757453488141919793, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
       propertyPath: soundManager
       value: 
-      objectReference: {fileID: 1949742032}
+      objectReference: {fileID: 0}
     - target: {fileID: 1757453488141919793, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
       propertyPath: destroyTimeCheckpoint
-      value: 90
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6434227950075583552, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
       propertyPath: hideVFX
@@ -44892,13 +44940,17 @@ PrefabInstance:
       propertyPath: m_Name
       value: GaryDeposit 1 (4)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1757453488141919793, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 8231847284743432186, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
       insertIndex: -1
       addedObject: {fileID: 381648201}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 8743089287312163130, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
+      insertIndex: 3
+      addedObject: {fileID: 985971371}
   m_SourcePrefab: {fileID: 100100000, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
 --- !u!4 &144561173 stripped
 Transform:
@@ -48111,6 +48163,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -48189,6 +48249,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -51465,6 +51533,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -53883,6 +53959,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -55599,6 +55683,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -55989,6 +56081,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -60513,6 +60613,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -61128,6 +61236,11 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
   m_PrefabInstance: {fileID: 250621269}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &250807702 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8743089287312163130, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
+  m_PrefabInstance: {fileID: 1522350149}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &250884355
 PrefabInstance:
@@ -64392,6 +64505,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -70944,6 +71065,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -71879,6 +72008,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -80481,6 +80618,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
   m_PrefabInstance: {fileID: 383118033}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &383833055 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8743089287312163130, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
+  m_PrefabInstance: {fileID: 1713136273}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &384116418
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -80801,6 +80943,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -83601,6 +83751,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
   m_PrefabInstance: {fileID: 407960808}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &408453095 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8743089287312163130, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
+  m_PrefabInstance: {fileID: 2090451285}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &408606686
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -85277,6 +85432,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -102281,6 +102444,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -103068,10 +103239,10 @@ PrefabInstance:
     - target: {fileID: 1757453488141919793, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
       propertyPath: soundManager
       value: 
-      objectReference: {fileID: 1949742032}
+      objectReference: {fileID: 0}
     - target: {fileID: 1757453488141919793, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
       propertyPath: destroyTimeCheckpoint
-      value: 90
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6434227950075583552, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
       propertyPath: hideVFX
@@ -103157,13 +103328,17 @@ PrefabInstance:
       propertyPath: m_Name
       value: GaryDeposit 1 (3)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1757453488141919793, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 8231847284743432186, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
       insertIndex: -1
       addedObject: {fileID: 908536977}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 8743089287312163130, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
+      insertIndex: 3
+      addedObject: {fileID: 1776486347}
   m_SourcePrefab: {fileID: 100100000, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
 --- !u!4 &517368670 stripped
 Transform:
@@ -108276,6 +108451,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -108822,6 +109005,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -109368,6 +109559,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -113502,6 +113701,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -119586,6 +119793,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -129726,6 +129941,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -130038,6 +130261,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -134436,6 +134667,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -141875,6 +142114,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 1222846288795814376, guid: e7d3a9822bc47c741b92f9162002827e, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1222846288795814376, guid: e7d3a9822bc47c741b92f9162002827e, type: 3}
       propertyPath: goldCrystalChance
       value: 7
       objectReference: {fileID: 0}
@@ -144311,6 +144554,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -146447,6 +146698,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -155027,6 +155286,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -155261,6 +155528,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -161180,6 +161455,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -162621,6 +162904,11 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
   m_PrefabInstance: {fileID: 922990112}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &924394913 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8743089287312163130, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
+  m_PrefabInstance: {fileID: 1002358034}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &924431147
 PrefabInstance:
@@ -171127,6 +171415,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -171910,6 +172206,26 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
   m_PrefabInstance: {fileID: 985858878}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &985971366 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8743089287312163130, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
+  m_PrefabInstance: {fileID: 144561172}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &985971371
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 985971366}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a3613045b93c02640a511b6ee0bf4417, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DepositVisible
+  hideVFX: {fileID: 8166428677156080154, guid: 41aef3ed678d79c44a9c301ea01f7f2f, type: 3}
+  destroyTimeCheckpoint: 30
+  soundManager: {fileID: 1949742032}
 --- !u!1001 &986249608
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -174336,6 +174652,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -174811,10 +175135,10 @@ PrefabInstance:
     - target: {fileID: 1757453488141919793, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
       propertyPath: soundManager
       value: 
-      objectReference: {fileID: 1949742032}
+      objectReference: {fileID: 0}
     - target: {fileID: 1757453488141919793, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
       propertyPath: destroyTimeCheckpoint
-      value: 120
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6434227950075583552, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
       propertyPath: hideVFX
@@ -174900,19 +175224,38 @@ PrefabInstance:
       propertyPath: m_Name
       value: GaryDeposit 1 (6)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1757453488141919793, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 8231847284743432186, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1974910881}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 8743089287312163130, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
+      insertIndex: 3
+      addedObject: {fileID: 1002358040}
   m_SourcePrefab: {fileID: 100100000, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
 --- !u!4 &1002358035 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8231847284743432186, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
   m_PrefabInstance: {fileID: 1002358034}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1002358040
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 924394913}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a3613045b93c02640a511b6ee0bf4417, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DepositVisible
+  hideVFX: {fileID: 8166428677156080154, guid: 41aef3ed678d79c44a9c301ea01f7f2f, type: 3}
+  destroyTimeCheckpoint: 30
+  soundManager: {fileID: 1949742032}
 --- !u!1001 &1002434192
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -190549,6 +190892,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -195541,6 +195892,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -199705,6 +200064,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -200719,6 +201086,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -202591,6 +202966,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -204754,7 +205137,7 @@ PrefabInstance:
     - target: {fileID: 6819117020956838355, guid: ab0f4ce6d7130e0459651a1d3bebebee, type: 3}
       propertyPath: spawnPosition
       value: 
-      objectReference: {fileID: 1514724080}
+      objectReference: {fileID: 484419981}
     - target: {fileID: 6819117020956838355, guid: ab0f4ce6d7130e0459651a1d3bebebee, type: 3}
       propertyPath: wallLayerMask.m_Bits
       value: 520
@@ -206871,6 +207254,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -217796,6 +218187,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -219668,6 +220067,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -220058,6 +220465,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -222242,6 +222657,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -224894,6 +225317,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -227078,6 +227509,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -229184,6 +229623,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -235317,6 +235764,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -238671,6 +239126,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -241133,6 +241596,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -246905,6 +247376,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -250259,6 +250738,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -252521,6 +253008,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -253613,6 +254108,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -257778,6 +258281,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -258023,10 +258534,10 @@ PrefabInstance:
     - target: {fileID: 1757453488141919793, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
       propertyPath: soundManager
       value: 
-      objectReference: {fileID: 1949742032}
+      objectReference: {fileID: 0}
     - target: {fileID: 1757453488141919793, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
       propertyPath: destroyTimeCheckpoint
-      value: 120
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6434227950075583552, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
       propertyPath: hideVFX
@@ -258112,19 +258623,38 @@ PrefabInstance:
       propertyPath: m_Name
       value: GaryDeposit 1 (5)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1757453488141919793, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 8231847284743432186, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
       insertIndex: -1
       addedObject: {fileID: 412010852}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 8743089287312163130, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
+      insertIndex: 3
+      addedObject: {fileID: 1522350155}
   m_SourcePrefab: {fileID: 100100000, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
 --- !u!4 &1522350150 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8231847284743432186, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
   m_PrefabInstance: {fileID: 1522350149}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1522350155
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 250807702}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a3613045b93c02640a511b6ee0bf4417, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DepositVisible
+  hideVFX: {fileID: 8166428677156080154, guid: 41aef3ed678d79c44a9c301ea01f7f2f, type: 3}
+  destroyTimeCheckpoint: 30
+  soundManager: {fileID: 1949742032}
 --- !u!1001 &1522551666
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -258757,6 +259287,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -261283,6 +261821,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -261673,6 +262219,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -263389,6 +263943,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -265027,6 +265589,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -275431,6 +276001,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -282451,6 +283029,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -287172,10 +287758,10 @@ PrefabInstance:
     - target: {fileID: 1757453488141919793, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
       propertyPath: soundManager
       value: 
-      objectReference: {fileID: 1949742032}
+      objectReference: {fileID: 0}
     - target: {fileID: 1757453488141919793, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
       propertyPath: destroyTimeCheckpoint
-      value: 60
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6434227950075583552, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
       propertyPath: hideVFX
@@ -287261,19 +287847,38 @@ PrefabInstance:
       propertyPath: m_Name
       value: GaryDeposit 1 (2)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1757453488141919793, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 8231847284743432186, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1581104099}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 8743089287312163130, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
+      insertIndex: 3
+      addedObject: {fileID: 1713136279}
   m_SourcePrefab: {fileID: 100100000, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
 --- !u!4 &1713136274 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8231847284743432186, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
   m_PrefabInstance: {fileID: 1713136273}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1713136279
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 383833055}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a3613045b93c02640a511b6ee0bf4417, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DepositVisible
+  hideVFX: {fileID: 8166428677156080154, guid: 41aef3ed678d79c44a9c301ea01f7f2f, type: 3}
+  destroyTimeCheckpoint: 30
+  soundManager: {fileID: 1949742032}
 --- !u!1001 &1714991092
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -288140,6 +288745,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -293709,6 +294322,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -294567,6 +295188,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -296275,6 +296904,26 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
   m_PrefabInstance: {fileID: 1776429577}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1776486342 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8743089287312163130, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
+  m_PrefabInstance: {fileID: 517368669}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1776486347
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1776486342}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a3613045b93c02640a511b6ee0bf4417, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DepositVisible
+  hideVFX: {fileID: 8166428677156080154, guid: 41aef3ed678d79c44a9c301ea01f7f2f, type: 3}
+  destroyTimeCheckpoint: 30
+  soundManager: {fileID: 1949742032}
 --- !u!1001 &1776633235
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -300261,6 +300910,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -303927,6 +304584,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -305565,6 +306230,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -310479,6 +311152,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -313443,6 +314124,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -315549,6 +316238,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -315783,6 +316480,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -316485,6 +317190,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -322883,7 +323596,7 @@ PrefabInstance:
     - target: {fileID: 5077514272796515372, guid: 5de2cc7de69bbcc499ea04fb31942732, type: 3}
       propertyPath: spawnPosition
       value: 
-      objectReference: {fileID: 484419981}
+      objectReference: {fileID: 1514724080}
     - target: {fileID: 5077514272796515372, guid: 5de2cc7de69bbcc499ea04fb31942732, type: 3}
       propertyPath: wallLayerMask.m_Bits
       value: 520
@@ -323337,6 +324050,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -323493,6 +324214,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -325599,6 +326328,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -326067,6 +326804,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -328125,6 +328870,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -329373,6 +330126,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -329763,6 +330524,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -329841,6 +330610,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -331557,6 +332334,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -342610,6 +343395,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -343390,6 +344183,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -344083,6 +344884,11 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
   m_PrefabInstance: {fileID: 2061779535}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &2061881520 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8743089287312163130, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
+  m_PrefabInstance: {fileID: 1532860046625468962}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &2061937496
 PrefabInstance:
@@ -347290,6 +348096,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -348155,10 +348969,10 @@ PrefabInstance:
     - target: {fileID: 1757453488141919793, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
       propertyPath: soundManager
       value: 
-      objectReference: {fileID: 1949742032}
+      objectReference: {fileID: 0}
     - target: {fileID: 1757453488141919793, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
       propertyPath: destroyTimeCheckpoint
-      value: 200
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6434227950075583552, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
       propertyPath: hideVFX
@@ -348244,19 +349058,38 @@ PrefabInstance:
       propertyPath: m_Name
       value: GaryDeposit 1 (1)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1757453488141919793, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 8231847284743432186, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
       insertIndex: -1
       addedObject: {fileID: 700025977}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 8743089287312163130, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
+      insertIndex: 3
+      addedObject: {fileID: 2090451291}
   m_SourcePrefab: {fileID: 100100000, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
 --- !u!4 &2090451286 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8231847284743432186, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
   m_PrefabInstance: {fileID: 2090451285}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &2090451291
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 408453095}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a3613045b93c02640a511b6ee0bf4417, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DepositVisible
+  hideVFX: {fileID: 8166428677156080154, guid: 41aef3ed678d79c44a9c301ea01f7f2f, type: 3}
+  destroyTimeCheckpoint: 30
+  soundManager: {fileID: 1949742032}
 --- !u!1001 &2091308821
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -348964,6 +349797,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -350602,6 +351443,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -354814,6 +355663,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2048781793}
     m_Modifications:
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: dirtBlockChance
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: -5947970865257416366, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
+      propertyPath: goldCrystalChance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -355059,10 +355916,10 @@ PrefabInstance:
     - target: {fileID: 1757453488141919793, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
       propertyPath: soundManager
       value: 
-      objectReference: {fileID: 1949742032}
+      objectReference: {fileID: 0}
     - target: {fileID: 1757453488141919793, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
       propertyPath: destroyTimeCheckpoint
-      value: 60
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4339242959731227943, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
       propertyPath: m_Radius
@@ -355160,19 +356017,38 @@ PrefabInstance:
       propertyPath: m_Name
       value: GaryDeposit 1
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1757453488141919793, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 8231847284743432186, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
       insertIndex: 0
       addedObject: {fileID: 1131217803}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 8743089287312163130, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
+      insertIndex: 3
+      addedObject: {fileID: 1532860046625468968}
   m_SourcePrefab: {fileID: 100100000, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
 --- !u!4 &1532860046625468963 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8231847284743432186, guid: 231ecd491bb8d394eb2f36a6b1893009, type: 3}
   m_PrefabInstance: {fileID: 1532860046625468962}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1532860046625468968
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2061881520}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a3613045b93c02640a511b6ee0bf4417, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DepositVisible
+  hideVFX: {fileID: 8166428677156080154, guid: 41aef3ed678d79c44a9c301ea01f7f2f, type: 3}
+  destroyTimeCheckpoint: 30
+  soundManager: {fileID: 1949742032}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

@@ -10,17 +10,17 @@ public class AddGemToBreakableBlock : MonoBehaviour
         {
             if (wallCheck.GetComponent<Diggable>() != null)
             {
-                int randomNum = Random.Range(0,11);
-
-                if (randomNum < SpawnData.Instance.GoldCrystalChance)
-                {
-                    wallCheck.GetComponent<Diggable>().ChangeCrystalType(CrystalDropType.SMALL);
-                }
-                else
-                {
-                    wallCheck.GetComponent<Diggable>().ChangeCrystalType(CrystalDropType.BIG);
-                }
-               
+                // int randomNum = Random.Range(0,11);
+                //
+                // if (randomNum < SpawnData.Instance.GoldCrystalChance)
+                // {
+                //     wallCheck.GetComponent<Diggable>().ChangeCrystalType(CrystalDropType.SMALL);
+                // }
+                // else
+                // {
+                //     wallCheck.GetComponent<Diggable>().ChangeCrystalType(CrystalDropType.BIG);
+                // }
+               wallCheck.GetComponent<Diggable>().SelectCrystalBlock();
             }
         }
     }
