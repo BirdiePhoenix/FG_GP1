@@ -40342,6 +40342,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!223 &117795944 stripped
+Canvas:
+  m_CorrespondingSourceObject: {fileID: 698601381493578998, guid: 5de2cc7de69bbcc499ea04fb31942732, type: 3}
+  m_PrefabInstance: {fileID: 1953414331}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &117862460
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -188825,6 +188830,28 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 530159772363485879, guid: 5de2cc7de69bbcc499ea04fb31942732, type: 3}
   m_PrefabInstance: {fileID: 1953414331}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1088780630
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1088780616}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d18f5171f6002a74c9b249ece3df9246, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ClosestPlayerUI
+  _otherPlayer: {fileID: 760501817}
+  _playerPosition: {fileID: 1088780616}
+  _individualCamera: {fileID: 1253348657}
+  _indicatorEffect: {fileID: 1822398546}
+  _ParticleEffect: {fileID: 0}
+  _canvas: {fileID: 117795944}
+  _screenPadding: 100
+  _smoothtime: 0.1
+  _easeInSpeed: 1
+  _easeOutSpeed: 1
 --- !u!1001 &1089047553
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -303763,6 +303790,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 264545157300022855, guid: 12c6d4360184e1a4f841c94f4f3b4f10, type: 3}
   m_PrefabInstance: {fileID: 1822337484}
   m_PrefabAsset: {fileID: 0}
+--- !u!224 &1822398546 stripped
+RectTransform:
+  m_CorrespondingSourceObject: {fileID: 2172621003287743559, guid: ab0f4ce6d7130e0459651a1d3bebebee, type: 3}
+  m_PrefabInstance: {fileID: 1185890923}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1824030004
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -322906,7 +322938,15 @@ PrefabInstance:
       objectReference: {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
     - target: {fileID: 6217581162952678613, guid: 5de2cc7de69bbcc499ea04fb31942732, type: 3}
       propertyPath: m_SpriteTilingProperty.pivot.y
-      value: 0.5
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 6217581162952678613, guid: 5de2cc7de69bbcc499ea04fb31942732, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.x
+      value: 4.133776
+      objectReference: {fileID: 0}
+    - target: {fileID: 6217581162952678613, guid: 5de2cc7de69bbcc499ea04fb31942732, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.y
+      value: 5.846667
       objectReference: {fileID: 0}
     - target: {fileID: 7409992087921265024, guid: 5de2cc7de69bbcc499ea04fb31942732, type: 3}
       propertyPath: m_LocalPosition.x
@@ -323016,6 +323056,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 9181597900627822557, guid: 5de2cc7de69bbcc499ea04fb31942732, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1088780628}
+    - targetCorrespondingSourceObject: {fileID: 9181597900627822557, guid: 5de2cc7de69bbcc499ea04fb31942732, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1088780630}
   m_SourcePrefab: {fileID: 100100000, guid: 5de2cc7de69bbcc499ea04fb31942732, type: 3}
 --- !u!1001 &1953901032
 PrefabInstance:
