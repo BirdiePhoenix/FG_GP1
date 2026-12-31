@@ -6,6 +6,7 @@ TagManager:
   tags:
   - Breakable
   - AudioManager
+  - DepositSite
   layers:
   - Default
   - TransparentFX
@@ -17,8 +18,8 @@ TagManager:
   - Player2
   - GemSpawn
   - OuterWall
-  - 
-  - 
+  - Player1UI
+  - Player2UI
   - 
   - 
   - 

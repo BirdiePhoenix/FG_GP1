@@ -1,3 +1,4 @@
+
 using UnityEngine;
 using System.Collections;
 
@@ -10,9 +11,14 @@ public class ClosestPlayerUI : MonoBehaviour
     [Header("Individual Camera to respective player")]
     [SerializeField] private Camera _individualCamera;
 
-    [Header("VFX position & glow")]
+    [Header("Indicator Effect")]
     [SerializeField] private RectTransform _indicatorEffect;
-    [SerializeField] private ParticleSystem _ParticleEffect;
+    [SerializeField] private SpriteRenderer _indicatorSprite;
+
+    [Header("Direction Arrow")]
+    [SerializeField] private Transform _directionArrow;
+    [SerializeField] private SpriteRenderer _arrowSprite;
+    [SerializeField] private float _arrowDistance = 0.6f;
 
     [Header("Canvas")]
     [SerializeField] private Canvas _canvas;
@@ -20,10 +26,13 @@ public class ClosestPlayerUI : MonoBehaviour
     [Header("Distance before indicator disappears")]
     [SerializeField] private float _closeDistance = 5f;
 
+    [Header("Base Opacity")]
+    [SerializeField, Range(0f, 1f)] private float _maxOpacity = 0.6f;
+
     [Header("BELOW ARE ANIMATION SETTINGS AND STUFF")]
 
     [Header("Padding between VFX and Camera corners")]
-    [SerializeField] private float _screenPadding = 100f;
+    [SerializeField] private float _screenPadding = 275f;
 
     [Header("Smooth")]
     [SerializeField] private float _smoothtime = 0.1f;
@@ -35,7 +44,6 @@ public class ClosestPlayerUI : MonoBehaviour
     private Vector2 _indicatorVelocity;
     private Transform _player;
 
-    private CanvasGroup _canvasGroup;
     private Coroutine _fadeCoroutine;
     private bool _isVisible;
 
@@ -43,14 +51,12 @@ public class ClosestPlayerUI : MonoBehaviour
     {
         _player = _playerPosition.transform;
 
-        _canvasGroup = _indicatorEffect.GetComponent<CanvasGroup>();
+        // Position arrow away from its pivot
+        _arrowSprite.transform.localPosition = Vector3.up * _arrowDistance;
 
-        if (_canvasGroup == null)
-        {
-            _canvasGroup = _indicatorEffect.gameObject.AddComponent<CanvasGroup>();
-        }
+        SetAlpha(_indicatorSprite, 0f);
+        SetAlpha(_arrowSprite, 0f);
 
-        _canvasGroup.alpha = 0f;
         _indicatorEffect.gameObject.SetActive(false);
     }
 
@@ -94,6 +100,15 @@ public class ClosestPlayerUI : MonoBehaviour
         {
             direction *= -1;
         }
+
+        // Rotate arrow around MissingPlayer icon
+        float angle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg;
+
+        _directionArrow.localRotation = Quaternion.Euler(
+            0f,
+            0f,
+            angle - 90f
+        );
 
         // Calculate padding in viewport coordinates
         float paddingX = _screenPadding / _individualCamera.pixelWidth;
@@ -162,16 +177,19 @@ public class ClosestPlayerUI : MonoBehaviour
             _indicatorEffect.gameObject.SetActive(true);
         }
 
-        float targetAlpha = fadeIn ? 1f : 0f;
+        float targetAlpha = fadeIn ? _maxOpacity : 0f;
         float fadeSpeed = fadeIn ? _easeInSpeed : _easeOutSpeed;
 
-        while (!Mathf.Approximately(_canvasGroup.alpha, targetAlpha))
+        while (!Mathf.Approximately(_indicatorSprite.color.a, targetAlpha))
         {
-            _canvasGroup.alpha = Mathf.MoveTowards(
-                _canvasGroup.alpha,
+            float newAlpha = Mathf.MoveTowards(
+                _indicatorSprite.color.a,
                 targetAlpha,
                 fadeSpeed * Time.deltaTime
             );
+
+            SetAlpha(_indicatorSprite, newAlpha);
+            SetAlpha(_arrowSprite, newAlpha);
 
             yield return null;
         }
@@ -182,5 +200,12 @@ public class ClosestPlayerUI : MonoBehaviour
         }
 
         _fadeCoroutine = null;
+    }
+
+    private void SetAlpha(SpriteRenderer sprite, float alpha)
+    {
+        Color color = sprite.color;
+        color.a = alpha;
+        sprite.color = color;
     }
 }
