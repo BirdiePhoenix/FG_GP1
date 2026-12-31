@@ -97138,7 +97138,7 @@ Transform:
   m_GameObject: {fileID: 484419980}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -87.4, y: -126.1, z: 0}
+  m_LocalPosition: {x: -159.8, y: -89.1, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -256404,7 +256404,7 @@ Transform:
   m_GameObject: {fileID: 1514724079}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 32.5, y: -125.3, z: 0}
+  m_LocalPosition: {x: 135.7, y: -88.3, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -353787,6 +353787,18 @@ PrefabInstance:
       propertyPath: textUI
       value: 
       objectReference: {fileID: 1189237835}
+    - target: {fileID: 4966080769252722158, guid: 0830419b6fd6b3a4dafbaed127e57090, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4966080769252722158, guid: 0830419b6fd6b3a4dafbaed127e57090, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4966080769252722158, guid: 0830419b6fd6b3a4dafbaed127e57090, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 7423784618886298771, guid: 0830419b6fd6b3a4dafbaed127e57090, type: 3}
       propertyPath: _pointSystem
       value: 
@@ -353795,6 +353807,10 @@ PrefabInstance:
       propertyPath: spawnPosition
       value: 
       objectReference: {fileID: 1514724080}
+    - target: {fileID: 8403651381430694156, guid: 0830419b6fd6b3a4dafbaed127e57090, type: 3}
+      propertyPath: _maxOpacity
+      value: 0.5
+      objectReference: {fileID: 0}
     - target: {fileID: 8403651381430694156, guid: 0830419b6fd6b3a4dafbaed127e57090, type: 3}
       propertyPath: _otherPlayer
       value: 
@@ -353855,6 +353871,22 @@ PrefabInstance:
     - target: {fileID: 1159229828120297136, guid: 405f7b214cac26347b159049620b60cf, type: 3}
       propertyPath: m_Name
       value: Player1 Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 3703960022964821756, guid: 405f7b214cac26347b159049620b60cf, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3703960022964821756, guid: 405f7b214cac26347b159049620b60cf, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3703960022964821756, guid: 405f7b214cac26347b159049620b60cf, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4501855143349383924, guid: 405f7b214cac26347b159049620b60cf, type: 3}
+      propertyPath: _maxOpacity
+      value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 4501855143349383924, guid: 405f7b214cac26347b159049620b60cf, type: 3}
       propertyPath: _otherPlayer

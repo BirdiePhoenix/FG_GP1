@@ -168,7 +168,7 @@ RectTransform:
   m_GameObject: {fileID: 3877093844302267111}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1.4999999, y: 1.4999999, z: 1.4999999}
+  m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 956221882549922379}
@@ -340,7 +340,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 99
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: ae2107d023d8a5748b876612a9972f45, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -805,8 +805,8 @@ MonoBehaviour:
   _arrowDistance: 0.6
   _canvas: {fileID: 4671580687014426388}
   _closeDistance: 6
-  _maxOpacity: 1
-  _screenPadding: 275
+  _maxOpacity: 0.5
+  _screenPadding: 500
   _smoothtime: 0.05
   _easeInSpeed: 0.25
   _easeOutSpeed: 3
